@@ -15,11 +15,11 @@ const port = process.env.PORT || 5000;
 app.use(express.json());
 
 db.connect((err) => {
-  if (err) {
-    console.error("Error connecting to MySQL:", err.stack);
-    return;
-  }
-  console.log("Connected to MySQL Database");
+  if (err) {
+    console.error("Error connecting to MySQL:", err.stack);
+    return;
+  }
+  console.log("Connected to MySQL Database");
 });
 
 app.use("/api/auth", AuthRoutes);
@@ -32,5 +32,5 @@ app.use("/tugas", TugasRoutes);
 app.use("/mata-kuliah", MataKuliahRoutes);
 
 app.listen(port, () => {
-  console.log(`Server running on port ${port}`);
+  console.log(`Server running on port ${port}`);
 });
